@@ -1,0 +1,11 @@
+{
+  "build": {"stool": 2, "brace": 1},
+  "parts": {
+    "stool": {"name": "Folding stool", "components": {"seat": 1, "brace": 2}, "days": 1},
+    "seat": {"name": "Seat", "components": {"board": 1, "screw": 4}, "days": 2},
+    "brace": {"name": "Cross brace", "stock": 1, "components": {"screw": 2, "leg": 2}, "days": 1},
+    "screw": {"name": "Steel screw", "pack": 12, "cents": 180, "stock": 3, "days": 1},
+    "board": {"name": "Pine board", "cents": 440, "stock": 1, "days": 4},
+    "leg": {"name": "Cut leg", "pack": 2, "cents": 325, "days": 3}
+  }
+}
